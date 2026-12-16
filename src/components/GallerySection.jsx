@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { Instagram, ExternalLink, Film } from "lucide-react";
 import MotionSection from "./MotionSection";
@@ -8,12 +9,33 @@ import { hospitalInfo } from "@/data/hospitalData";
 import styles from "./GallerySection.module.css";
 
 export default function GallerySection() {
+  const sectionRef = useRef(null);
+  const [shouldLoadVideos, setShouldLoadVideos] = useState(false);
+
+  useEffect(() => {
+    const el = sectionRef.current;
+    if (!el) return;
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries[0]?.isIntersecting) {
+          setShouldLoadVideos(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: "250px" }
+    );
+
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, []);
+
   const instagramHref =
     hospitalInfo.instagramUrl || "https://www.instagram.com/";
 
   return (
     <MotionSection id="gallery" className="section section-shade-blue">
-      <div className="container">
+      <div className="container" ref={sectionRef}>
         <div className="section-header">
           <div className="eyebrow">
             <Film size={15} />
@@ -48,10 +70,12 @@ export default function GallerySection() {
                 <div className={styles.videoWrap}>
                   <video
                     className={styles.video}
-                    src={`${item.videoSrc}#t=0.5`}
+                    src={
+                      shouldLoadVideos ? `${item.videoSrc}#t=0.5` : undefined
+                    }
                     controls
                     playsInline
-                    preload="metadata"
+                    preload={shouldLoadVideos ? "metadata" : "none"}
                   />
                   <span className={`badge ${badgeClass} ${styles.floatingTag}`}>
                     {item.tag}

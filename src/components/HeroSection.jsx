@@ -38,12 +38,11 @@ export default function HeroSection() {
     if (video.readyState >= 2) {
       tryPlay();
     } else {
-      video.addEventListener("loadeddata", tryPlay, { once: true });
-      video.load();
+      video.addEventListener("canplay", tryPlay, { once: true });
     }
 
     return () => {
-      video.removeEventListener("loadeddata", tryPlay);
+      video.removeEventListener("canplay", tryPlay);
     };
   }, []);
 
@@ -152,18 +151,14 @@ export default function HeroSection() {
               <video
                 ref={videoRef}
                 className={styles.heroVideo}
+                src="/videos/hero-logo-animation.mp4"
                 autoPlay
                 muted
                 playsInline
                 preload="auto"
                 onError={() => setVideoFailed(true)}
                 aria-label="Sri Kyra Emergency & Trauma Center medical logo animation"
-              >
-                <source
-                  src="/videos/hero-logo-animation.mp4"
-                  type="video/mp4"
-                />
-              </video>
+              />
             )}
           </div>
         </div>
