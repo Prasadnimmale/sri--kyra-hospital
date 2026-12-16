@@ -152,7 +152,6 @@ export default function HeroSection() {
               <video
                 ref={videoRef}
                 className={styles.heroVideo}
-                poster="/images/sri-kyra-logo.png?v=5"
                 autoPlay
                 muted
                 playsInline
