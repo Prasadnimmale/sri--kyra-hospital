@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import {
@@ -14,6 +15,38 @@ import { hospitalInfo } from "@/data/hospitalData";
 import styles from "./HeroSection.module.css";
 
 export default function HeroSection() {
+  const videoRef = useRef(null);
+  const [videoFailed, setVideoFailed] = useState(false);
+
+  useEffect(() => {
+    const video = videoRef.current;
+    if (!video) return;
+
+    video.muted = true;
+    video.defaultMuted = true;
+    video.playsInline = true;
+
+    const tryPlay = () => {
+      const promise = video.play();
+      if (promise && typeof promise.catch === "function") {
+        promise.catch(() => {
+          // If browser/Low Power Mode blocks autoplay, keep poster visible cleanly
+        });
+      }
+    };
+
+    if (video.readyState >= 2) {
+      tryPlay();
+    } else {
+      video.addEventListener("loadeddata", tryPlay, { once: true });
+      video.load();
+    }
+
+    return () => {
+      video.removeEventListener("loadeddata", tryPlay);
+    };
+  }, []);
+
   return (
     <section id="home" className={styles.hero}>
       <div className={`container ${styles.grid}`}>
@@ -109,19 +142,33 @@ export default function HeroSection() {
 
         <div className={styles.visualCol}>
           <div className={styles.videoFrame}>
-            <video
-              className={styles.heroVideo}
-              src="/videos/hero-logo-animation.mp4"
-              autoPlay
-              muted
-              playsInline
-              preload="auto"
-              aria-label="Sri Kyra Emergency & Trauma Center medical logo animation"
-            />
+            {videoFailed ? (
+              <img
+                src="/images/sri-kyra-logo.png?v=5"
+                alt="Sri Kyra Emergency & Trauma Center Logo"
+                className={styles.fallbackLogo}
+              />
+            ) : (
+              <video
+                ref={videoRef}
+                className={styles.heroVideo}
+                poster="/images/sri-kyra-logo.png?v=5"
+                autoPlay
+                muted
+                playsInline
+                preload="auto"
+                onError={() => setVideoFailed(true)}
+                aria-label="Sri Kyra Emergency & Trauma Center medical logo animation"
+              >
+                <source
+                  src="/videos/hero-logo-animation.mp4"
+                  type="video/mp4"
+                />
+              </video>
+            )}
           </div>
         </div>
       </div>
     </section>
   );
 }
-

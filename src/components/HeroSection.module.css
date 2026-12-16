@@ -156,6 +156,14 @@
   filter: brightness(1.08) contrast(1.1);
 }
 
+.fallbackLogo {
+  width: 78%;
+  max-width: 420px;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
 @media (max-width: 992px) {
   .hero {
     padding: 48px 0 68px;
