@@ -1,0 +1,250 @@
+.page {
+  background: var(--grad-bg);
+  padding: 40px 0 88px;
+  min-height: 75vh;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  margin-bottom: 22px;
+}
+
+.backLink:hover {
+  color: var(--primary);
+}
+
+.card {
+  background: #FFFFFF;
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: 36px;
+}
+
+.heroRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  flex-wrap: wrap;
+  padding-bottom: 26px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.iconBox {
+  width: 68px;
+  height: 68px;
+  border-radius: 18px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconBlue {
+  background: var(--grad-light-blue);
+  color: var(--primary);
+  border: 1px solid #C8E2FF;
+}
+
+.iconRed {
+  background: var(--grad-light-red);
+  color: var(--emergency);
+  border: 1px solid #FECACA;
+}
+
+.iconGreen {
+  background: var(--grad-light-green);
+  color: var(--health);
+  border: 1px solid #BBF7D0;
+}
+
+.heroText {
+  flex: 1;
+  min-width: 260px;
+}
+
+.title {
+  margin: 10px 0 8px;
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.2;
+}
+
+.subtitle {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.bannerWrap {
+  margin-top: 24px;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  max-height: 360px;
+  background: var(--grad-light-red);
+}
+
+.bannerImg {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  object-position: center 22%;
+  display: block;
+}
+
+.availability {
+  margin-top: 22px;
+}
+
+.noteIcon {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--primary);
+}
+
+.availability p {
+  margin: 0;
+}
+
+.grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+}
+
+.subHeading {
+  margin: 0 0 12px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.minorHeading {
+  margin: 22px 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.bodyText {
+  margin: 0;
+  font-size: 0.98rem;
+  color: var(--text-secondary);
+  line-height: 1.72;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+  line-height: 1.5;
+}
+
+.checkIcon {
+  color: var(--health);
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.doctorList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.doctorItem {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: #F8FBFF;
+  border: 1px solid var(--border-light);
+  transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
+}
+
+.doctorItem:hover {
+  background: var(--primary-soft);
+  border-color: #B8DCFF;
+  transform: translateX(2px);
+}
+
+.docAvatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--grad-light-blue);
+  border: 1px solid #B8DCFF;
+  color: var(--primary-dark);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.92rem;
+  flex-shrink: 0;
+}
+
+.docInfo {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  min-width: 0;
+}
+
+.docInfo strong {
+  font-size: 0.96rem;
+  color: var(--text-primary);
+  margin-bottom: 3px;
+}
+
+.docHospital {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.arrow {
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+@media (max-width: 860px) {
+  .card {
+    padding: 24px;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroCta {
+    width: 100%;
+  }
+
+  .heroCta .btn {
+    width: 100%;
+  }
+}
+

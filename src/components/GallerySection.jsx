@@ -1,0 +1,110 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Instagram, ExternalLink, Film } from "lucide-react";
+import MotionSection from "./MotionSection";
+import { galleryVideos } from "@/data/reviewsAndGallery";
+import { hospitalInfo } from "@/data/hospitalData";
+import styles from "./GallerySection.module.css";
+
+export default function GallerySection() {
+  const instagramHref =
+    hospitalInfo.instagramUrl || "https://www.instagram.com/";
+
+  return (
+    <MotionSection id="gallery" className="section section-shade-blue">
+      <div className="container">
+        <div className="section-header">
+          <div className="eyebrow">
+            <Film size={15} />
+            <span>Hospital Video Gallery &amp; Instagram</span>
+          </div>
+          <h2 className="section-title">
+            Emergency &amp; Orthopedic Care Reels
+          </h2>
+          <p className="section-subtitle">
+            Watch hospital updates, emergency trauma readiness, and orthopedic
+            care highlights from Sri Kyra Emergency &amp; Trauma Center,
+            Kakinada.
+          </p>
+        </div>
+
+        <div className={styles.videoGrid}>
+          {galleryVideos.map((item) => {
+            const badgeClass =
+              item.tone === "red"
+                ? "badge-red"
+                : item.tone === "green"
+                ? "badge-green"
+                : "badge-blue";
+
+            return (
+              <motion.article
+                key={item.id}
+                className={`card ${styles.card}`}
+                whileHover={{ y: -4 }}
+                transition={{ duration: 0.2 }}
+              >
+                <div className={styles.videoWrap}>
+                  <video
+                    className={styles.video}
+                    src={`${item.videoSrc}#t=0.5`}
+                    controls
+                    playsInline
+                    preload="metadata"
+                  />
+                  <span className={`badge ${badgeClass} ${styles.floatingTag}`}>
+                    {item.tag}
+                  </span>
+                </div>
+
+                <div className={styles.body}>
+                  <span className={styles.category}>{item.category}</span>
+                  <h3 className={styles.title}>{item.title}</h3>
+                  <p className={styles.desc}>{item.description}</p>
+
+                  <a
+                    href={instagramHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className={styles.cardInstaBtn}
+                  >
+                    <Instagram size={16} />
+                    <span>View on Instagram</span>
+                    <ExternalLink size={14} />
+                  </a>
+                </div>
+              </motion.article>
+            );
+          })}
+        </div>
+
+        <div className={styles.instagramFooter}>
+          <div className={styles.instagramMeta}>
+            <span className={styles.instaIcon}>
+              <Instagram size={22} />
+            </span>
+            <div>
+              <strong>Follow Sri Kyra Emergency &amp; Trauma Center on Instagram</strong>
+              <p>
+                Stay connected for orthopedic awareness videos, trauma care
+                updates, and hospital highlights.
+              </p>
+            </div>
+          </div>
+
+          <a
+            href={instagramHref}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.followInstaBtn}
+          >
+            <Instagram size={18} />
+            <span>Follow on Instagram</span>
+            <ExternalLink size={15} />
+          </a>
+        </div>
+      </div>
+    </MotionSection>
+  );
+}

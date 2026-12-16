@@ -1,0 +1,223 @@
+.logoRoot {
+  display: inline-flex;
+  align-items: center;
+  user-select: none;
+  line-height: 1;
+  font-family: "Montserrat", "Plus Jakarta Sans", sans-serif;
+}
+
+/* Horizontal Navbar Lockup */
+.horizontal {
+  flex-direction: row;
+  gap: 10px;
+}
+
+.horizontal .emblem {
+  width: 64px;
+  height: 64px;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.horizontal .wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  min-width: 172px;
+}
+
+.horizontal .titleBlock {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 0.92;
+}
+
+.horizontal .sri {
+  font-size: 0.5rem;
+  font-weight: 700;
+  color: #0E3F8F;
+  letter-spacing: 0.14em;
+  margin-bottom: 2px;
+  padding-left: 1px;
+}
+
+.horizontal .kyra {
+  font-size: 1.88rem;
+  font-weight: 800;
+  color: #0E3F8F;
+  letter-spacing: 0.1em;
+  line-height: 0.88;
+}
+
+.horizontal .subTitle {
+  margin-top: 4px;
+  font-size: 0.56rem;
+  font-weight: 800;
+  color: #C41E2E;
+  letter-spacing: 0.055em;
+  white-space: nowrap;
+}
+
+.horizontal .divider {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #CBD5E1;
+  margin: 4px 0 3px;
+}
+
+.horizontal .tagline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.54rem;
+  font-weight: 500;
+  color: #334E68;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+.pipe {
+  color: #94A3B8;
+  font-weight: 400;
+}
+
+/* Stacked Footer Lockup */
+.stacked {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 6px;
+  padding: 12px 16px 10px;
+  border-radius: 16px;
+  background: #FFFFFF;
+  border: 1px solid #C8E2FF;
+  box-shadow: var(--shadow-xs);
+}
+
+.stacked .emblem {
+  width: 96px;
+  height: 96px;
+  object-fit: contain;
+  display: block;
+}
+
+.stacked .wordmark {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  width: 186px;
+}
+
+.stacked .titleBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 0.92;
+}
+
+.stacked .sri {
+  font-size: 0.55rem;
+  font-weight: 700;
+  color: #0E3F8F;
+  letter-spacing: 0.14em;
+  margin-bottom: 2px;
+  padding-left: 2px;
+}
+
+.stacked .kyra {
+  font-size: 2.25rem;
+  font-weight: 800;
+  color: #0E3F8F;
+  letter-spacing: 0.1em;
+  line-height: 0.88;
+  width: 100%;
+  text-align: center;
+}
+
+.stacked .subTitle {
+  margin-top: 5px;
+  font-size: 0.6rem;
+  font-weight: 800;
+  color: #C41E2E;
+  letter-spacing: 0.055em;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.stacked .divider {
+  display: block;
+  width: 100%;
+  height: 1px;
+  background: #CBD5E1;
+  margin: 4px 0 4px;
+}
+
+.stacked .tagline {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.58rem;
+  font-weight: 500;
+  color: #334E68;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+}
+
+/* Mobile Responsive Scaling for Navbar Horizontal Lockup */
+@media (max-width: 768px) {
+  .horizontal {
+    gap: 8px;
+  }
+
+  .horizontal .emblem {
+    width: 54px;
+    height: 54px;
+  }
+
+  .horizontal .wordmark {
+    min-width: 152px;
+  }
+
+  .horizontal .kyra {
+    font-size: 1.65rem;
+  }
+
+  .horizontal .subTitle {
+    font-size: 0.55rem;
+  }
+
+  .horizontal .tagline {
+    font-size: 0.51rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .horizontal {
+    gap: 7px;
+  }
+
+  .horizontal .emblem {
+    width: 48px;
+    height: 48px;
+  }
+
+  .horizontal .wordmark {
+    min-width: 138px;
+  }
+
+  .horizontal .kyra {
+    font-size: 1.48rem;
+  }
+
+  .horizontal .subTitle {
+    font-size: 0.5rem;
+  }
+
+  .horizontal .tagline {
+    font-size: 0.47rem;
+  }
+}

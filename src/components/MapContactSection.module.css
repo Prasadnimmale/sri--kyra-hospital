@@ -1,0 +1,178 @@
+.grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.infoCard {
+  padding: 28px;
+  border-radius: var(--radius-lg);
+  background: var(--grad-bg);
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.block {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.iconBox {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.iconBlue {
+  background: var(--grad-light-blue);
+  color: var(--primary);
+  border: 1px solid #C8E2FF;
+}
+
+.iconRed {
+  background: var(--grad-light-red);
+  color: var(--emergency);
+  border: 1px solid #FECACA;
+}
+
+.iconGreen {
+  background: var(--grad-light-green);
+  color: var(--health);
+  border: 1px solid #BBF7D0;
+}
+
+.blockTitle {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.address {
+  font-style: normal;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+}
+
+.blockText {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.phoneLink {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+.ctaGroup {
+  margin-top: auto;
+  padding-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ctaGroup .btn {
+  width: 100%;
+}
+
+.mapWrap {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  box-shadow: var(--shadow-md);
+  min-height: 410px;
+  background: var(--grad-light-blue);
+}
+
+.mapFrame {
+  width: 100%;
+  height: 100%;
+  min-height: 410px;
+  border: 0;
+  display: block;
+}
+
+@media (max-width: 920px) {
+  .grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .mapWrap,
+  .mapFrame {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 600px) {
+  .infoCard {
+    padding: 18px 16px;
+    border-radius: 20px;
+    gap: 14px;
+  }
+
+  .block {
+    padding: 14px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid var(--border-light);
+    gap: 12px;
+  }
+
+  .iconBox {
+    width: 38px;
+    height: 38px;
+    border-radius: 10px;
+  }
+
+  .blockTitle {
+    font-size: 0.95rem;
+    margin-bottom: 4px;
+  }
+
+  .address,
+  .blockText {
+    font-size: 0.87rem;
+    line-height: 1.5;
+  }
+
+  .phoneLink {
+    font-size: 1rem;
+  }
+
+  .ctaGroup {
+    padding-top: 4px;
+    gap: 10px;
+  }
+
+  .ctaGroup a {
+    font-size: 0.9rem;
+    padding: 13px 16px;
+    white-space: normal;
+    text-align: center;
+  }
+
+  .mapWrap,
+  .mapFrame {
+    min-height: 280px;
+    border-radius: 20px;
+  }
+}
+
