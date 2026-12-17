@@ -121,6 +121,7 @@ export const galleryVideos = [
       "Patient-focused orthopedic guidance, surgical care awareness, and recovery insights from Sri Kyra Center.",
     videoSrc: "/videos/gallery-2.mp4",
     poster: "/images/gallery-orthopedic.jpg",
+    reelUrl: "https://www.instagram.com/reel/DRCORCKiTEZ/?hvrq=MWtocWNhNzU0Ym83YQ==",
     tag: "Orthopedic Care",
     tone: "blue",
   },
