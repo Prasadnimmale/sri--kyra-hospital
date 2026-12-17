@@ -133,6 +133,7 @@ export const galleryVideos = [
       "Hygienic clinical environment and supportive doctors and nursing team serving patients across Kakinada.",
     videoSrc: "/videos/gallery-3.mp4",
     poster: "/images/sri-kyra-building-hd.jpg",
+    reelUrl: "https://www.instagram.com/reel/DROG_KokwWh/?cnvx=MWNqNzg3b3JheDZ6cQ==",
     tag: "Sri Kyra Center",
     tone: "green",
   },
