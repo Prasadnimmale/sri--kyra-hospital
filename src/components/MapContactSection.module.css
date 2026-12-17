@@ -92,6 +92,19 @@
   width: 100%;
 }
 
+.whatsappBtn {
+  background: #25D366;
+  color: #FFFFFF;
+  border-color: #25D366;
+  box-shadow: 0 6px 16px rgba(37, 211, 102, 0.24);
+}
+
+.whatsappBtn:hover {
+  background: #1EB858;
+  border-color: #1EB858;
+  box-shadow: 0 10px 22px rgba(37, 211, 102, 0.3);
+}
+
 .mapWrap {
   border-radius: var(--radius-lg);
   overflow: hidden;
