@@ -114,6 +114,18 @@ export const galleryVideos = [
     tone: "red",
   },
   {
+    id: "gallery-video-6",
+    category: "Trauma & Surgery",
+    title: "24/7 Emergency & Orthopedic Support",
+    description:
+      "Prompt clinical evaluation, fracture care, and compassionate patient support at Sri Kyra Emergency & Trauma Center.",
+    videoSrc: "/videos/gallery-6.mp4",
+    poster: "/images/gallery-emergency.jpg",
+    reelUrl: "https://www.instagram.com/reel/DcycqJ8ziFZ/?cnvx=Y3VxbDQ1YnZzODJ5",
+    tag: "24/7 Care",
+    tone: "red",
+  },
+  {
     id: "gallery-video-2",
     category: "Orthopedic Awareness",
     title: "Joint, Knee & Trauma Care Highlights",
@@ -160,18 +172,6 @@ export const galleryVideos = [
     reelUrl: "https://www.instagram.com/reel/DVVv6AGCScb/?jplx=YmJxZDI1cDNuNmxm",
     tag: "Awareness",
     tone: "green",
-  },
-  {
-    id: "gallery-video-6",
-    category: "Trauma & Surgery",
-    title: "24/7 Emergency & Orthopedic Support",
-    description:
-      "Prompt clinical evaluation, fracture care, and compassionate patient support at Sri Kyra Emergency & Trauma Center.",
-    videoSrc: "/videos/gallery-6.mp4",
-    poster: "/images/gallery-emergency.jpg",
-    reelUrl: "https://www.instagram.com/reel/DcycqJ8ziFZ/?cnvx=Y3VxbDQ1YnZzODJ5",
-    tag: "24/7 Care",
-    tone: "red",
   },
 ];
 
