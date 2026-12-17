@@ -29,6 +29,8 @@ export default function ServiceCard({ service, onSelectForBooking }) {
           <img
             src={service.image}
             alt={service.title}
+            loading="lazy"
+            decoding="async"
             className={`${styles.media} ${
               service.imageFit === "contain" ? styles.mediaContain : ""
             }`}
