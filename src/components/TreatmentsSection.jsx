@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Activity, Info } from "lucide-react";
+import { Activity } from "lucide-react";
 import MotionSection from "./MotionSection";
 import ServiceCard from "./ServiceCard";
 import { services } from "@/data/services";
@@ -66,17 +66,6 @@ export default function TreatmentsSection({ onSelectServiceForBooking }) {
               onSelectForBooking={onSelectServiceForBooking}
             />
           ))}
-        </div>
-
-        <div className={`info-banner ${styles.disclaimer}`}>
-          <Info size={18} className={styles.disclaimerIcon} />
-          <p>
-            <strong>Service Availability Note:</strong> Services shown above are
-            compiled from the listed doctor specialties across Kakinada. Please
-            confirm exact procedure availability directly with Sri Kyra
-            Emergency &amp; Trauma Center or the respective specialist&apos;s
-            affiliated hospital.
-          </p>
         </div>
       </div>
     </MotionSection>
