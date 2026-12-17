@@ -91,7 +91,7 @@ export default function GallerySection() {
                     className={styles.cardInstaBtn}
                   >
                     <Instagram size={16} />
-                    <span>View Reel on Instagram</span>
+                    <span>View on Instagram</span>
                     <ExternalLink size={14} />
                   </a>
                 </div>
