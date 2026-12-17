@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Navigation, Instagram, Phone } from "lucide-react";
+import { MapPin, Navigation, Instagram, Phone, ArrowRight } from "lucide-react";
 import { hospitalInfo, navLinks } from "@/data/hospitalData";
 import { services } from "@/data/services";
 import { doctors } from "@/data/doctors";
@@ -104,9 +104,10 @@ export default function Footer() {
                 </Link>
               </li>
             ))}
-            <li>
-              <Link href="/doctors" className={styles.linkStrong}>
-                View All Specialists →
+            <li className={styles.viewAllItem}>
+              <Link href="/doctors" className={styles.viewAllBtn}>
+                <span>View All Specialists</span>
+                <ArrowRight size={14} />
               </Link>
             </li>
           </ul>

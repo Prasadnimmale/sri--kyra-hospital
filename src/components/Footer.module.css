@@ -122,6 +122,34 @@
   color: var(--primary-dark);
 }
 
+.viewAllItem {
+  margin-top: 6px;
+}
+
+.viewAllBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 8px 14px;
+  border-radius: 10px;
+  background: #FFFFFF;
+  color: var(--primary-dark);
+  border: 1px solid #B8DCFF;
+  font-size: 0.84rem;
+  font-weight: 700;
+  box-shadow: var(--shadow-xs);
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease,
+    transform 0.18s ease;
+}
+
+.viewAllBtn:hover {
+  background: var(--primary);
+  color: #FFFFFF;
+  border-color: var(--primary);
+  transform: translateY(-1px);
+}
+
 .addressBlock {
   display: flex;
   align-items: flex-start;
