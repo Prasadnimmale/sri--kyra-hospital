@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { Info, Stethoscope } from "lucide-react";
+import { Stethoscope } from "lucide-react";
 import MotionSection from "./MotionSection";
 import DoctorCard from "./DoctorCard";
 import { doctors } from "@/data/doctors";
@@ -36,16 +36,6 @@ export default function DoctorsSection({ onSelectDoctorForBooking }) {
             Explore orthopedic, joint replacement, fracture, and spine
             specialists with transparent hospital affiliation details across
             Kakinada.
-          </p>
-        </div>
-
-        <div className={`info-banner ${styles.notice}`}>
-          <Info size={18} className={styles.noticeIcon} />
-          <p>
-            <strong>Hospital Affiliation Notice:</strong> Doctors marked with{" "}
-            <em>External Affiliation</em> practice at their respective Kakinada
-            hospitals as listed on each card and are not presented as employees
-            of Sri Kyra Emergency &amp; Trauma Center.
           </p>
         </div>
 
