@@ -145,6 +145,7 @@ export const galleryVideos = [
       "Patient-friendly trauma response, clear specialist guidance, and modern orthopedic care in Kakinada.",
     videoSrc: "/videos/gallery-4.mp4",
     poster: "/images/about-hospital.jpg",
+    reelUrl: "https://www.instagram.com/reel/DUkakVzCWSC/?hvrq=eTF0bXRhMmwwYXNn",
     tag: "Trauma Care",
     tone: "blue",
   },
