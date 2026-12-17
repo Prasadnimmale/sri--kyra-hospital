@@ -157,6 +157,7 @@ export const galleryVideos = [
       "Helpful orthopedic awareness and patient recovery highlights from Sri Kyra Emergency & Trauma Center.",
     videoSrc: "/videos/gallery-5.mp4",
     poster: "/images/hero-hospital.jpg",
+    reelUrl: "https://www.instagram.com/reel/DVVv6AGCScb/?jplx=YmJxZDI1cDNuNmxm",
     tag: "Awareness",
     tone: "green",
   },
