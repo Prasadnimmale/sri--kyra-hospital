@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { MapPin, Navigation, Instagram, Phone, ArrowRight } from "lucide-react";
+import { MapPin, Navigation, Instagram, Facebook, Phone, ArrowRight } from "lucide-react";
 import { hospitalInfo, navLinks } from "@/data/hospitalData";
 import { services } from "@/data/services";
 import { doctors } from "@/data/doctors";
@@ -30,6 +30,53 @@ export default function Footer() {
             Pradesh.
           </p>
 
+          <div className={styles.socialIconsRow} aria-label="Social media links">
+            <a
+              href={hospitalInfo.instagramUrl || "https://www.instagram.com/"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${styles.socialIconBtn} ${styles.instaBtn}`}
+              aria-label="Instagram"
+              title="Instagram"
+            >
+              <Instagram size={18} />
+            </a>
+
+            <a
+              href={hospitalInfo.facebookUrl || "https://www.facebook.com/"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${styles.socialIconBtn} ${styles.fbBtn}`}
+              aria-label="Facebook"
+              title="Facebook"
+            >
+              <Facebook size={18} />
+            </a>
+
+            <a
+              href={hospitalInfo.whatsappUrl || "https://wa.me/919256725567"}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={`${styles.socialIconBtn} ${styles.waBtn}`}
+              aria-label="WhatsApp"
+              title="Chat on WhatsApp"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+              </svg>
+            </a>
+          </div>
+
           <div className={styles.socialRow}>
             <a
               href={hospitalInfo.googleMapsDirectionsUrl}
@@ -40,23 +87,6 @@ export default function Footer() {
               <Navigation size={15} />
               <span>Google Maps Directions</span>
             </a>
-
-            {hospitalInfo.instagramUrl ? (
-              <a
-                href={hospitalInfo.instagramUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.footerPill}
-              >
-                <Instagram size={15} />
-                <span>Instagram</span>
-              </a>
-            ) : (
-              <span className={styles.footerPillMuted}>
-                <Instagram size={15} />
-                <span>Instagram (URL Pending)</span>
-              </span>
-            )}
           </div>
         </div>
 

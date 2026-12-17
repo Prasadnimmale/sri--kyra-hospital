@@ -19,7 +19,9 @@ export const hospitalInfo = {
   // Only populate once verified hospital details are officially provided
   verifiedPhone: "9256725567",
   verifiedPhoneDisplay: "+91 92567 25567",
+  whatsappUrl: "https://wa.me/919256725567",
   instagramUrl: null,
+  facebookUrl: null,
   googleReviewsUrl: null,
 };
 
