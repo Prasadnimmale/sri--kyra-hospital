@@ -256,12 +256,12 @@
   }
 
   .inner {
-    height: 92px;
+    height: 78px;
     gap: 12px;
   }
 
   .fullLogoImg {
-    width: min(245px, calc(100vw - 96px));
+    width: min(200px, calc(100vw - 110px));
     height: auto;
     max-width: none;
   }
@@ -273,11 +273,11 @@
 
 @media (max-width: 400px) {
   .inner {
-    height: 88px;
+    height: 74px;
   }
 
   .fullLogoImg {
-    width: min(235px, calc(100vw - 94px));
+    width: min(185px, calc(100vw - 104px));
     height: auto;
     max-width: none;
   }
