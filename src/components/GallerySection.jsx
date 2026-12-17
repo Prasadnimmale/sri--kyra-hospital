@@ -64,8 +64,19 @@ export default function GallerySection() {
               <motion.article
                 key={item.id}
                 className={`card ${styles.card}`}
+                initial={{
+                  opacity: 0,
+                  y: 24,
+                  clipPath: "inset(0px 0px 24px 0px round 16px)",
+                }}
+                whileInView={{
+                  opacity: 1,
+                  y: 0,
+                  clipPath: "inset(0px 0px 0px 0px round 16px)",
+                }}
+                viewport={{ once: true, amount: "some", margin: "0px 0px 90px 0px" }}
                 whileHover={{ y: -4 }}
-                transition={{ duration: 0.2 }}
+                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
               >
                 <div className={styles.videoWrap}>
                   <video
