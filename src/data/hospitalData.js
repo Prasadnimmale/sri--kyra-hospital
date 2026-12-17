@@ -25,7 +25,8 @@ export const hospitalInfo = {
   instagramReelsUrl:
     "https://www.instagram.com/kyrakkdofficial/reels/?dmpr=cHQycjhvbG45M3E0",
   facebookUrl: "https://www.facebook.com/kyrakkdofficial/",
-  googleReviewsUrl: null,
+  googleReviewsUrl:
+    "https://www.google.com/search?q=sri+kyra+emergency+%26+trauma+center&oq=s&gs_lcrp=EgZjaHJvbWUqCAgDEEUYJxg7MgYIABBFGDwyBggBEEUYPDIGCAIQRRg8MggIAxBFGCcYOzIICAQQRRgnGDsyBggFEEUYPDIGCAYQRRg8MgYIBxBFGD3SAQgyNzIwajBqN6gCALACAA",
 };
 
 export const navLinks = [
