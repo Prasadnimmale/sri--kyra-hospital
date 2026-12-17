@@ -22,6 +22,8 @@ export const hospitalInfo = {
   whatsappUrl:
     "https://wa.me/919256725567?text=Hello%20Sri%20Kyra%20Emergency%20%26%20Trauma%20Center%2C%20I%20would%20like%20to%20inquire%20about%20an%20appointment.",
   instagramUrl: "https://www.instagram.com/kyrakkdofficial?dmpr=cHQycjhvbG45M3E0",
+  instagramReelsUrl:
+    "https://www.instagram.com/kyrakkdofficial/reels/?dmpr=cHQycjhvbG45M3E0",
   facebookUrl: "https://www.facebook.com/kyrakkdofficial/",
   googleReviewsUrl: null,
 };

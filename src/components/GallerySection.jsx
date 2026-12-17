@@ -32,6 +32,8 @@ export default function GallerySection() {
 
   const instagramHref =
     hospitalInfo.instagramUrl || "https://www.instagram.com/";
+  const instagramReelsHref =
+    hospitalInfo.instagramReelsUrl || instagramHref;
 
   return (
     <MotionSection id="gallery" className="section section-shade-blue">
@@ -83,13 +85,13 @@ export default function GallerySection() {
                   <p className={styles.desc}>{item.description}</p>
 
                   <a
-                    href={instagramHref}
+                    href={item.reelUrl || instagramReelsHref}
                     target="_blank"
                     rel="noopener noreferrer"
                     className={styles.cardInstaBtn}
                   >
                     <Instagram size={16} />
-                    <span>View on Instagram</span>
+                    <span>View Reel on Instagram</span>
                     <ExternalLink size={14} />
                   </a>
                 </div>
