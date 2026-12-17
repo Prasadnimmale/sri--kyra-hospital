@@ -1,9 +1,9 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { motion } from "framer-motion";
 import { Instagram, ExternalLink, Film } from "lucide-react";
 import MotionSection from "./MotionSection";
+import RevealCard from "./RevealCard";
 import { galleryVideos } from "@/data/reviewsAndGallery";
 import { hospitalInfo } from "@/data/hospitalData";
 import styles from "./GallerySection.module.css";
@@ -61,23 +61,7 @@ export default function GallerySection() {
                 : "badge-blue";
 
             return (
-              <motion.article
-                key={item.id}
-                className={`card ${styles.card}`}
-                initial={{
-                  opacity: 0,
-                  y: 24,
-                  clipPath: "inset(0px 0px 24px 0px round 16px)",
-                }}
-                whileInView={{
-                  opacity: 1,
-                  y: 0,
-                  clipPath: "inset(0px 0px 0px 0px round 16px)",
-                }}
-                viewport={{ once: true, amount: "some", margin: "0px 0px 90px 0px" }}
-                whileHover={{ y: -4 }}
-                transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-              >
+              <RevealCard key={item.id} className={`card ${styles.card}`}>
                 <div className={styles.videoWrap}>
                   <video
                     className={styles.video}
@@ -109,7 +93,7 @@ export default function GallerySection() {
                     <ExternalLink size={14} />
                   </a>
                 </div>
-              </motion.article>
+              </RevealCard>
             );
           })}
         </div>

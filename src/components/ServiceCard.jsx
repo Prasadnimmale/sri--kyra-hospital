@@ -1,9 +1,9 @@
 "use client";
 
 import Link from "next/link";
-import { motion } from "framer-motion";
 import { ArrowRight, CalendarCheck } from "lucide-react";
 import MedicalIcon from "./MedicalIcon";
+import RevealCard from "./RevealCard";
 import styles from "./ServiceCard.module.css";
 
 export default function ServiceCard({ service, onSelectForBooking }) {
@@ -15,21 +15,8 @@ export default function ServiceCard({ service, onSelectForBooking }) {
       : styles.iconBlue;
 
   return (
-    <motion.article
+    <RevealCard
       className={`card ${styles.card} ${service.image ? styles.hasImage : ""}`}
-      initial={{
-        opacity: 0,
-        y: 24,
-        clipPath: "inset(0px 0px 24px 0px round 16px)",
-      }}
-      whileInView={{
-        opacity: 1,
-        y: 0,
-        clipPath: "inset(0px 0px 0px 0px round 16px)",
-      }}
-      viewport={{ once: true, amount: "some", margin: "0px 0px 90px 0px" }}
-      whileHover={{ y: -4 }}
-      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
     >
       {service.image ? (
         <div
@@ -109,7 +96,7 @@ export default function ServiceCard({ service, onSelectForBooking }) {
           )}
         </div>
       </div>
-    </motion.article>
+    </RevealCard>
   );
 }
 

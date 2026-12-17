@@ -1,8 +1,8 @@
 "use client";
 
-import { motion } from "framer-motion";
 import { MessageSquareHeart, ExternalLink, Star, CheckCircle2 } from "lucide-react";
 import MotionSection from "./MotionSection";
+import RevealCard from "./RevealCard";
 import MedicalIcon from "./MedicalIcon";
 import { reviewThemes, googleReviews } from "@/data/reviewsAndGallery";
 import { hospitalInfo } from "@/data/hospitalData";
@@ -55,22 +55,9 @@ export default function ReviewsSection() {
         {/* Verified Google Reviews Cards */}
         <div className={styles.reviewsGrid}>
           {googleReviews.map((review) => (
-            <motion.article
+            <RevealCard
               key={review.id}
               className={`card ${styles.reviewCard}`}
-              initial={{
-                opacity: 0,
-                y: 24,
-                clipPath: "inset(0px 0px 24px 0px round 16px)",
-              }}
-              whileInView={{
-                opacity: 1,
-                y: 0,
-                clipPath: "inset(0px 0px 0px 0px round 16px)",
-              }}
-              viewport={{ once: true, amount: "some", margin: "0px 0px 90px 0px" }}
-              whileHover={{ y: -4 }}
-              transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
             >
               <div className={styles.reviewHeader}>
                 <span
@@ -107,7 +94,7 @@ export default function ReviewsSection() {
               </div>
 
               <p className={styles.reviewText}>&ldquo;{review.text}&rdquo;</p>
-            </motion.article>
+            </RevealCard>
           ))}
         </div>
 
