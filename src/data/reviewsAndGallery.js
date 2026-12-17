@@ -169,6 +169,7 @@ export const galleryVideos = [
       "Prompt clinical evaluation, fracture care, and compassionate patient support at Sri Kyra Emergency & Trauma Center.",
     videoSrc: "/videos/gallery-6.mp4",
     poster: "/images/gallery-emergency.jpg",
+    reelUrl: "https://www.instagram.com/reel/DcycqJ8ziFZ/?cnvx=Y3VxbDQ1YnZzODJ5",
     tag: "24/7 Care",
     tone: "red",
   },
