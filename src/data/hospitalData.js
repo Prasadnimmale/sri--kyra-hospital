@@ -20,7 +20,7 @@ export const hospitalInfo = {
   verifiedPhone: "9256725567",
   verifiedPhoneDisplay: "+91 92567 25567",
   whatsappUrl: "https://wa.me/919256725567",
-  instagramUrl: null,
+  instagramUrl: "https://www.instagram.com/popular/kyra-hospital-kakinada/",
   facebookUrl: null,
   googleReviewsUrl: null,
 };
