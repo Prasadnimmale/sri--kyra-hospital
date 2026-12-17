@@ -192,10 +192,24 @@
 .selectAction {
   display: inline-flex;
   align-items: center;
-  gap: 6px;
-  font-size: 0.84rem;
+  justify-content: center;
+  gap: 7px;
+  width: 100%;
+  padding: 10px 16px;
+  border-radius: 10px;
+  background: var(--grad-light-blue);
+  border: 1px solid #B8DCFF;
+  font-size: 0.86rem;
   font-weight: 700;
-  color: var(--primary);
+  color: var(--primary-dark);
+  transition: background-color 0.18s ease, color 0.18s ease, border-color 0.18s ease;
+}
+
+.selectCard:hover .selectAction,
+.selectCardActive .selectAction {
+  background: var(--primary);
+  border-color: var(--primary);
+  color: #FFFFFF;
 }
 
 .selectedDoctorSummary {
