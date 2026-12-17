@@ -109,6 +109,7 @@ export const galleryVideos = [
       "Inside look at emergency readiness, orthopedic expertise, and patient care at Sri Kyra Emergency & Trauma Center, Kakinada.",
     videoSrc: "/videos/gallery-1.mp4",
     poster: "/images/gallery-emergency.jpg",
+    reelUrl: "https://www.instagram.com/reel/DcQFnXaC4jh/?gwpx=a2ZycGYzeWIxMnFr",
     tag: "Emergency Care",
     tone: "red",
   },
