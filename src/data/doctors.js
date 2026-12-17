@@ -15,7 +15,7 @@ export const doctors = [
       "24/7 Emergency Trauma Care",
       "Knee Replacements & Complex Fractures",
     ],
-    bio: "Dr. T. Venkata Bhargav (MBBS, MS Orthopaedics) focuses on joint replacement, sports injuries, arthroscopy (keyhole surgery), and 24/7 emergency trauma care. Patient feedback also highlights his work in knee replacements, chronic back pain relief, and complex fracture surgeries.",
+    bio: "Dr. T. Venkata Bhargav (MBBS, MS Orthopaedics) focuses on joint replacement, sports injuries, arthroscopy (keyhole surgery), and 24/7 emergency trauma care at Sri Kyra Emergency & Trauma Center. Patient feedback also highlights his expertise in knee replacements, chronic back pain relief, and complex fracture surgeries.",
     serviceSlugs: [
       "joint-replacement-surgery",
       "knee-surgery",
@@ -23,6 +23,7 @@ export const doctors = [
       "arthroscopy-keyhole-surgery",
       "emergency-trauma-care",
       "fracture-treatment-surgery",
+      "wrist-ankle-fracture-surgery",
       "complex-fracture-management",
       "spine-back-pain-care",
       "orthopedic-consultation",
@@ -36,7 +37,7 @@ export const doctors = [
     qualifications: "MBBS, MS (Orthopaedics)",
     hospital: "Sri Kyra Emergency & Trauma Center",
     affiliationType: "sri-kyra",
-    affiliationBadge: "Orthopedic & Rheumatology Specialist",
+    affiliationBadge: "Sri Kyra Emergency & Trauma Center",
     specialtySummary:
       "Orthopedic and rheumatology consultation, fractures, meniscus tears, rotator cuff injuries, and spinal conditions.",
     focusAreas: [
@@ -46,7 +47,7 @@ export const doctors = [
       "Rotator Cuff Injuries",
       "Spinal Conditions",
     ],
-    bio: "Dr. Niroopa Karri (MBBS, MS Orthopaedics) provides specialized orthopedic and rheumatology consultation alongside focused care for fractures, meniscus tears, rotator cuff injuries, and spinal conditions.",
+    bio: "Dr. Niroopa Karri (MBBS, MS Orthopaedics) provides specialized orthopedic and rheumatology consultation alongside focused care for fractures, meniscus tears, rotator cuff injuries, and spinal conditions at Sri Kyra Emergency & Trauma Center.",
     serviceSlugs: [
       "orthopedic-consultation",
       "fracture-treatment-surgery",
@@ -57,121 +58,8 @@ export const doctors = [
     initials: "NK",
     accentTone: "green",
   },
-  {
-    slug: "dr-k-uma-shankar",
-    name: "Dr. K. Uma Shankar",
-    qualifications: "MS (Ortho) Gold Medalist",
-    hospital: "Laxmi Hospital (Godarigunta)",
-    affiliationType: "external",
-    affiliationBadge: "Laxmi Hospital (Godarigunta)",
-    specialtySummary:
-      "High-volume orthopedic surgeries, knee surgery, and chronic back pain management.",
-    focusAreas: [
-      "High-Volume Orthopedic Surgeries",
-      "Knee Surgery",
-      "Chronic Back Pain Management",
-    ],
-    bio: "Dr. K. Uma Shankar (MS Ortho, Gold Medalist) is affiliated with Laxmi Hospital (Godarigunta), focusing on high-volume orthopedic surgeries, knee surgery, and chronic back pain management.",
-    serviceSlugs: [
-      "knee-surgery",
-      "spine-back-pain-care",
-      "joint-replacement-surgery",
-      "orthopedic-consultation",
-    ],
-    initials: "US",
-    accentTone: "blue",
-  },
-  {
-    slug: "dr-mani-kumar",
-    name: "Dr. Mani Kumar",
-    qualifications: null,
-    hospital: "Medway Sanjivi Hospitals (Rama Rao Peta)",
-    affiliationType: "external",
-    affiliationBadge: "Medway Sanjivi Hospitals (Rama Rao Peta)",
-    specialtySummary:
-      "Fracture surgeries (wrist, ankle, and trauma) and general orthopedic care.",
-    focusAreas: [
-      "Wrist Fracture Surgery",
-      "Ankle Fracture Surgery",
-      "Trauma Fracture Surgeries",
-      "General Orthopedic Care",
-    ],
-    bio: "Dr. Mani Kumar is affiliated with Medway Sanjivi Hospitals (Rama Rao Peta), with clinical focus on fracture surgeries—including wrist, ankle, and trauma fractures—as well as general orthopedic care.",
-    serviceSlugs: [
-      "wrist-ankle-fracture-surgery",
-      "fracture-treatment-surgery",
-      "emergency-trauma-care",
-      "orthopedic-consultation",
-    ],
-    initials: "MK",
-    accentTone: "blue",
-  },
-  {
-    slug: "dr-partha-pratim-chatterjee",
-    name: "Dr. Partha Pratim Chatterjee",
-    qualifications: null,
-    hospital: "Apollo Hospitals (Surya Rao Peta)",
-    affiliationType: "external",
-    affiliationBadge: "Apollo Hospitals (Surya Rao Peta)",
-    specialtySummary:
-      "Orthopedic surgery, joint care, and trauma management.",
-    focusAreas: [
-      "Orthopedic Surgery",
-      "Joint Care",
-      "Trauma Management",
-    ],
-    bio: "Dr. Partha Pratim Chatterjee is affiliated with Apollo Hospitals (Surya Rao Peta), focusing on orthopedic surgery, joint care, and trauma management.",
-    serviceSlugs: [
-      "joint-replacement-surgery",
-      "emergency-trauma-care",
-      "fracture-treatment-surgery",
-      "orthopedic-consultation",
-    ],
-    initials: "PC",
-    accentTone: "blue",
-  },
-  {
-    slug: "dr-venkata-reddy",
-    name: "Dr. Venkata Reddy",
-    qualifications: null,
-    hospital: "7 STAR Super Specialty Hospital (Main Road, Rama Rao Peta)",
-    affiliationType: "external",
-    affiliationBadge: "7 STAR Super Specialty Hospital (Rama Rao Peta)",
-    specialtySummary:
-      "Leg and complex fracture surgeries, joint care, and Aarogyasri-covered orthopedic procedures.",
-    focusAreas: [
-      "Leg & Complex Fracture Surgeries",
-      "Joint Care",
-      "Aarogyasri-Covered Orthopedic Procedures",
-    ],
-    bio: "Dr. Venkata Reddy is affiliated with 7 STAR Super Specialty Hospital (Main Road, Rama Rao Peta), focusing on leg and complex fracture surgeries, joint care, and Aarogyasri-covered orthopedic procedures.",
-    serviceSlugs: [
-      "complex-fracture-management",
-      "fracture-treatment-surgery",
-      "joint-replacement-surgery",
-      "orthopedic-consultation",
-    ],
-    initials: "VR",
-    accentTone: "green",
-  },
-  {
-    slug: "dr-a-ravi-kiran",
-    name: "Dr. A. Ravi Kiran",
-    qualifications: null,
-    hospital:
-      "Sneha Multispeciality Hospital / Dr. A. Ravi Kiran Clinic (Bhanugudi Junction)",
-    affiliationType: "external",
-    affiliationBadge: "Sneha Multispeciality / Clinic (Bhanugudi Junction)",
-    specialtySummary: "Orthopedic and spine surgery.",
-    focusAreas: ["Orthopedic Surgery", "Spine Surgery"],
-    bio: "Dr. A. Ravi Kiran is affiliated with Sneha Multispeciality Hospital / Dr. A. Ravi Kiran Clinic (Bhanugudi Junction), focusing on orthopedic and spine surgery.",
-    serviceSlugs: ["spine-back-pain-care", "orthopedic-consultation"],
-    initials: "RK",
-    accentTone: "blue",
-  },
 ];
 
 export function getDoctorBySlug(slug) {
   return doctors.find((doc) => doc.slug === slug) || null;
 }
-

@@ -17,7 +17,7 @@ export const services = [
       "Acute trauma requiring immediate clinical evaluation",
     ],
     availabilityNote:
-      "24/7 emergency trauma care is listed under Dr. T. Venkata Bhargav at Sri Kyra Emergency & Trauma Center, and trauma management is also listed under specialists at external Kakinada hospitals.",
+      "24/7 emergency trauma care is provided at Sri Kyra Emergency & Trauma Center, Kakinada.",
   },
   {
     slug: "joint-replacement-surgery",
@@ -55,7 +55,7 @@ export const services = [
       "Difficulty climbing stairs or bearing weight",
     ],
     availabilityNote:
-      "Offered by listed orthopedic specialists across Sri Kyra Emergency & Trauma Center and affiliated Kakinada hospitals. Please confirm directly with the chosen hospital.",
+      "Offered at Sri Kyra Emergency & Trauma Center, Kakinada. Please contact +91 92567 25567 to confirm consultation timings.",
   },
   {
     slug: "fracture-treatment-surgery",
@@ -175,7 +175,7 @@ export const services = [
       "Spinal injury or posture-related mechanical back conditions",
     ],
     availabilityNote:
-      "Listed across multiple specialists including Sri Kyra and external Kakinada hospitals. Confirm exact surgical or consultation services with the respective hospital.",
+      "Available for consultation at Sri Kyra Emergency & Trauma Center, Kakinada. Please confirm consultation timings directly.",
   },
   {
     slug: "orthopedic-consultation",
@@ -215,7 +215,7 @@ export const services = [
       "Suspected joint-involving extremity fractures",
     ],
     availabilityNote:
-      "Wrist and ankle fracture surgeries are specifically listed under Dr. Mani Kumar (Medway Sanjivi Hospitals, Rama Rao Peta). Confirm availability with the respective hospital.",
+      "Please contact Sri Kyra Emergency & Trauma Center (+91 92567 25567) to confirm evaluation and treatment availability.",
   },
   {
     slug: "complex-fracture-management",
@@ -235,7 +235,7 @@ export const services = [
       "Non-healing or malaligned fractures requiring specialist review",
     ],
     availabilityNote:
-      "Complex fracture surgeries are highlighted in patient feedback for Dr. T. Venkata Bhargav and listed under Dr. Venkata Reddy (7 STAR Super Specialty Hospital, Rama Rao Peta).",
+      "Complex fracture surgeries are highlighted in patient feedback for Dr. T. Venkata Bhargav at Sri Kyra Emergency & Trauma Center, Kakinada.",
   },
 ];
 
