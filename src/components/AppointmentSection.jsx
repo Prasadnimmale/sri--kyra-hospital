@@ -655,26 +655,14 @@ export default function AppointmentSection({
                 </div>
 
                 <span className="badge badge-green">
-                  Frontend Booking Preview Ready
+                  Appointment Summary Ready
                 </span>
                 <h3 className={styles.confirmTitle}>
                   Appointment Details Prepared
                 </h3>
                 <p className={styles.confirmSub}>
-                  Reference Preview ID: <strong>{referenceId}</strong>
+                  Reference ID: <strong>{referenceId}</strong>
                 </p>
-
-                <div className={`info-banner info-banner-red ${styles.confirmNotice}`}>
-                  <AlertCircle size={18} className={styles.bannerIcon} />
-                  <p>
-                    <strong>Important Notice:</strong> This is a frontend
-                    demonstration only. Your request has{" "}
-                    <strong>not been submitted</strong> to Sri Kyra Emergency
-                    &amp; Trauma Center or any affiliated hospital. Please
-                    contact or visit the respective hospital directly to
-                    confirm your appointment.
-                  </p>
-                </div>
 
                 <div className={styles.summaryTable}>
                   <div className={styles.summaryRow}>
