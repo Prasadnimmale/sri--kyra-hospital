@@ -19,6 +19,7 @@ import MotionSection from "./MotionSection";
 import MedicalIcon from "./MedicalIcon";
 import { doctors } from "@/data/doctors";
 import { services } from "@/data/services";
+import { hospitalInfo } from "@/data/hospitalData";
 import styles from "./AppointmentSection.module.css";
 
 const PREFERRED_TIMES = [
@@ -55,6 +56,7 @@ export default function AppointmentSection({
 
   const [errors, setErrors] = useState({});
   const [referenceId, setReferenceId] = useState("");
+  const [submittedNotice, setSubmittedNotice] = useState(false);
 
   // Sync external pre-selections (from DoctorCard, ServiceCard, or detail page URLs)
   useEffect(() => {
@@ -159,9 +161,35 @@ export default function AppointmentSection({
     e.preventDefault();
     if (!validateForm()) return;
 
-    const demoCode = `DEMO-${Math.floor(100000 + Math.random() * 900000)}`;
+    const demoCode = `SKY-${Math.floor(100000 + Math.random() * 900000)}`;
     setReferenceId(demoCode);
+    setSubmittedNotice(false);
     setStep(4);
+  };
+
+  const handleSubmitConfirmation = () => {
+    setSubmittedNotice(true);
+    const lines = [
+      "Hello Sri Kyra Emergency & Trauma Center,",
+      "I would like to confirm an appointment:",
+      `Reference ID: ${referenceId}`,
+      `Patient Name: ${formData.patientName}`,
+      `Mobile: ${formData.mobile}`,
+      `Email: ${formData.email}`,
+      `Doctor: ${selectedDoctor?.name || ""}`,
+      `Treatment / Service: ${selectedService?.title || ""}`,
+      `Preferred Date: ${formData.preferredDate}`,
+      `Preferred Time: ${formData.preferredTime}`,
+      formData.message.trim() ? `Notes: ${formData.message.trim()}` : null,
+    ].filter(Boolean);
+
+    const phone = hospitalInfo.verifiedPhone
+      ? `91${hospitalInfo.verifiedPhone.replace(/\D/g, "")}`
+      : "919256725567";
+    const waUrl = `https://wa.me/${phone}?text=${encodeURIComponent(
+      lines.join("\n")
+    )}`;
+    window.open(waUrl, "_blank", "noopener,noreferrer");
   };
 
   const handleReset = () => {
@@ -178,6 +206,7 @@ export default function AppointmentSection({
     });
     setErrors({});
     setReferenceId("");
+    setSubmittedNotice(false);
   };
 
   const minDate = getTodayDateString();
@@ -605,7 +634,7 @@ export default function AppointmentSection({
                       className="btn btn-primary btn-lg"
                     >
                       <CalendarCheck size={18} />
-                      <span>Preview Appointment Confirmation</span>
+                      <span>Continue to Confirmation</span>
                     </button>
                   </div>
                 </form>
@@ -689,13 +718,33 @@ export default function AppointmentSection({
                 <div className={styles.confirmActions}>
                   <button
                     type="button"
-                    className="btn btn-primary"
+                    className={`btn btn-lg ${styles.submitConfirmBtn}`}
+                    onClick={handleSubmitConfirmation}
+                  >
+                    <CheckCircle2 size={18} />
+                    <span>Submit Confirmation</span>
+                  </button>
+
+                  <button
+                    type="button"
+                    className="btn btn-secondary"
                     onClick={handleReset}
                   >
                     <RotateCcw size={16} />
-                    <span>Start Another Booking Preview</span>
+                    <span>Book Another Appointment</span>
                   </button>
                 </div>
+
+                {submittedNotice && (
+                  <p className={styles.sentHint}>
+                    WhatsApp opened with your appointment summary to{" "}
+                    <strong>
+                      {hospitalInfo.verifiedPhoneDisplay || "+91 92567 25567"}
+                    </strong>{" "}
+                    — tap Send in WhatsApp to share it directly with the
+                    hospital desk.
+                  </p>
+                )}
               </motion.div>
             )}
         </div>

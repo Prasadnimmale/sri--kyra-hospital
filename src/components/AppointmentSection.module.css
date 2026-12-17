@@ -472,7 +472,36 @@
 
 .confirmActions {
   display: flex;
+  flex-wrap: wrap;
+  align-items: center;
   justify-content: center;
+  gap: 12px;
+  width: 100%;
+}
+
+.submitConfirmBtn {
+  background: #15803D;
+  color: #FFFFFF;
+  border-color: #15803D;
+  box-shadow: 0 8px 18px rgba(21, 128, 61, 0.24);
+}
+
+.submitConfirmBtn:hover {
+  background: #166534;
+  border-color: #166534;
+  box-shadow: 0 10px 22px rgba(21, 128, 61, 0.32);
+}
+
+.sentHint {
+  margin: 16px 0 0;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--grad-light-green);
+  border: 1px solid #BBF7D0;
+  color: #14532D;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  width: 100%;
 }
 
 @media (max-width: 960px) {
@@ -513,7 +542,8 @@
     justify-content: stretch;
   }
 
-  .formFooter button {
+  .formFooter button,
+  .confirmActions button {
     width: 100%;
     max-width: 100%;
     padding: 13px 16px;
