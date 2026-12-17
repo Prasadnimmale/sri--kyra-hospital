@@ -21,7 +21,7 @@ export const hospitalInfo = {
   verifiedPhoneDisplay: "+91 92567 25567",
   whatsappUrl: "https://wa.me/919256725567",
   instagramUrl: "https://www.instagram.com/kyrakkdofficial?dmpr=cHQycjhvbG45M3E0",
-  facebookUrl: null,
+  facebookUrl: "https://www.facebook.com/kyrakkdofficial/",
   googleReviewsUrl: null,
 };
 
