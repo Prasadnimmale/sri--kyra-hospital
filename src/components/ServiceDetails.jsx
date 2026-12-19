@@ -7,7 +7,6 @@ import {
   CalendarCheck,
   CheckCircle2,
   Building2,
-  Info,
   ArrowRight,
 } from "lucide-react";
 import { doctors } from "@/data/doctors";
@@ -73,14 +72,6 @@ export default function ServiceDetails({ service }) {
               />
             </div>
           )}
-
-          <div className={`info-banner ${styles.availability}`}>
-            <Info size={18} className={styles.noteIcon} />
-            <p>
-              <strong>Availability Information:</strong>{" "}
-              {service.availabilityNote}
-            </p>
-          </div>
 
           <div className={styles.grid}>
             <div>
