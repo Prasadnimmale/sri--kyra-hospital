@@ -1,12 +1,12 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, CalendarCheck } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import MedicalIcon from "./MedicalIcon";
 import RevealCard from "./RevealCard";
 import styles from "./ServiceCard.module.css";
 
-export default function ServiceCard({ service, onSelectForBooking }) {
+export default function ServiceCard({ service }) {
   const toneClass =
     service.tone === "red"
       ? styles.iconRed
@@ -70,30 +70,11 @@ export default function ServiceCard({ service, onSelectForBooking }) {
         <div className={styles.actions}>
           <Link
             href={`/treatments/${service.slug}`}
-            className="btn btn-secondary btn-sm"
+            className="btn btn-soft-blue btn-sm"
           >
             <span>Learn More</span>
-            <ArrowRight size={14} />
+            <ArrowRight size={15} />
           </Link>
-
-          {onSelectForBooking ? (
-            <button
-              type="button"
-              className="btn btn-soft-blue btn-sm"
-              onClick={() => onSelectForBooking(service.slug)}
-            >
-              <CalendarCheck size={14} />
-              <span>Book</span>
-            </button>
-          ) : (
-            <Link
-              href={`/appointment?service=${service.slug}`}
-              className="btn btn-soft-blue btn-sm"
-            >
-              <CalendarCheck size={14} />
-              <span>Book</span>
-            </Link>
-          )}
         </div>
       </div>
     </RevealCard>
